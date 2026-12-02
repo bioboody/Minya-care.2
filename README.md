@@ -1,2 +1,31 @@
-# Minya-care.2
-**MinyaCare** is a digital healthcare platform designed to connect patients with doctors and clinics in Minya, Egypt.  The platform aims to make healthcare more accessible by helping users discover doctors, explore medical specialties, and find nearby healthcare services through a simple and user-friendly interface. 
+# MinyaCare Frontend
+
+واجهة MinyaCare الأمامية باستخدام React + TypeScript + Vite.
+
+## التشغيل على Windows
+
+1. فك ضغط مجلد المشروع.
+2. افتح مجلد `MinyaCare-Frontend`.
+3. اضغط على شريط العنوان في مستكشف الملفات، واكتب `cmd` ثم Enter.
+4. نفّذ:
+
+```bash
+npm install
+npm run dev
+```
+
+5. افتح الرابط الذي يظهر في CMD، غالبًا `http://localhost:5173`.
+
+## الصفحات
+- الرئيسية بتصميم MinyaCare المرجعي.
+- الخدمات القريبة: عيادة، مستشفى، صيدلية.
+- البحث حسب التخصص.
+- صفحات تسجيل المريض وطلب انضمام الطبيب.
+- لوحة إدارة أولية تشمل أقسام الأطباء وPremium والمسؤولين.
+- حول المنصة والتواصل.
+
+## ملاحظات صريحة
+- المشروع Frontend فقط، ولا يوجد Backend أو قاعدة بيانات أو تسجيل دخول فعلي أو حفظ للنماذج.
+- لا يحتوي على أسماء أطباء أو عيادات أو مستشفيات أو صيدليات أو أرقام أو تقييمات مختلقة.
+- نتائج البحث والخدمات القريبة ستظل فارغة إلى أن تُضاف بيانات حقيقية موثوقة وتُربط بالواجهة.
+- صورة النيل ومعلم المنيا المستخدمة في أسفل الصفحة مقتطف بصري من الصورة المرجعية التي أرسلها صاحب المشروع.
